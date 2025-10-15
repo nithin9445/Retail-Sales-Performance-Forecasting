@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv
+*.pyc
+
+# Data
+data/processed/*
+!data/processed/.gitkeep
+
+# Reports
+reports/figures/*
+!reports/figures/.gitkeep
+
+# OS
+.DS_Store
