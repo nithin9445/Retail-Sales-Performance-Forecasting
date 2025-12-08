@@ -1,6 +1,5 @@
 # Retail Sales Performance & Forecasting (Ireland)
 
-Ready-to-run project showcasing **end-to-end data analysis** (clean → analyze → visualize → forecast) on a realistic, synthetic **Irish retail** dataset (Jan 2022 – Sep 2025). Perfect for a **Data Analyst internship portfolio in Ireland**.
 
 ## 📦 What's Inside
 - `data/raw/orders_ireland_2022_2025.csv` – synthetic daily orders (city/county, category, price, revenue, profit)
